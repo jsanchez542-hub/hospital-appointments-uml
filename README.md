@@ -64,4 +64,4 @@ Open `model/hospital-appointments.mdj` in StarUML 7.1 or later. The Casos de uso
 
 ## Team
 
-This was a team project of four students. I rebuilt the use case model when the team's first file was lost, drew the class diagram, the business diagram and the robustness diagram, and brought my teammates' diagrams into the shared model, fixing the notation where it did not follow UML. I also wrote the course reports. My teammates drew the first use case diagrams, the sequence diagrams, the component and package diagrams, the object and deployment diagrams, the business use cases and the domain model.
+This was a team project of four students. I rebuilt the use case model when the team's first file was lost, drew the class diagram, the business diagram and the robustness diagram, and brought my teammates' diagrams into the shared model with one consistent notation. I also wrote the course reports. My teammates drew the first use case diagrams, the sequence diagrams, the component and package diagrams, the object and deployment diagrams, the business use cases and the domain model.
